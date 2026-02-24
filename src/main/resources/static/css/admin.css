@@ -1,0 +1,124 @@
+body {
+    background: #dcdfe3;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* Heading */
+.heading {
+    text-align: center;
+    font-size: 30px;
+    color: #555;
+    margin-top: 40px;
+}
+
+/* Login Box */
+.admin-box {
+    width: 360px;
+    background: #fff;
+    margin: 30px auto;
+    padding: 25px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.admin-box h3 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.field input {
+    width: 100%;
+    height: 40px;
+    padding-left: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.field small {
+    color: red;
+    display: none;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+/* Button Row */
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.row a {
+    color: #1e73be;
+    text-decoration: none;
+}
+
+/* Button */
+button {
+    background: #1e4f7c;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #163d5f;
+}
+
+/* Toast (Top Right) */
+.toast {
+    display: none;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #c9534d;
+    color: white;
+    padding: 15px 18px;
+    border-radius: 4px;
+    z-index: 1000;
+}
+
+.toast b {
+    margin-left: 12px;
+    cursor: pointer;
+}
+
+/* Inside Error Box */
+.error-box {
+    display: none;   /* Hidden initially */
+    background: #e04b37;
+    color: white;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+    border-radius: 4px;
+}
+
+.error-box b {
+    float: right;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer{
+            width: 90%;
+            
+            background-color: rgb(12, 134, 182);
+            padding: 20px;
+            color: white;
+            margin: 20px auto;
+            font-size: 14px;
+            border-radius: 3px;
+            line-height: 1.5;
+        }
+
+        .footer a{
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+

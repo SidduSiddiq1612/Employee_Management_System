@@ -1,0 +1,128 @@
+.css-wrapper {
+    width: 100%;
+}
+
+/* Card */
+.css-card {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Tabs */
+.css-tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+}
+
+.css-tab {
+    padding: 12px 22px;
+    background: #3f8dbf;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.css-tab:not(.active) {
+    background: #f4f6f9;
+    color: #3f8dbf;
+}
+
+.css-tab.active {
+    background: #3f8dbf;
+}
+
+/* Content */
+.css-content {
+    padding: 50px 20px;
+    min-height: 260px;
+}
+
+.tab-section {
+    display: none;
+}
+
+.tab-section.active {
+    display: block;
+}
+
+/* Center Wrap */
+.center-wrap {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Links */
+.link-item {
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.red { color: red; }
+.blue { color: blue; }
+.green { color: green; }
+.orange { color: orange; }
+.purple { color: purple; }
+
+/* Labels & Buttons */
+.label,
+.btn {
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 15px;
+    color: #fff;
+}
+
+.btn {
+    border: none;
+    cursor: pointer;
+}
+
+.default { background: #d9d9d9; color:#333; }
+.primary { background: #3498db; }
+.success { background: #00a651; }
+.info { background: #00b7eb; }
+.warning { background: #f39c12; }
+.danger { background: #e74c3c; }
+
+/* Alerts */
+.alert-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.alert {
+    padding: 14px 20px;
+    border-radius: 4px;
+    color: #fff;
+    position: relative;
+}
+
+.close-alert {
+    position: absolute;
+    right: 16px;
+    top: 10px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* Progress */
+.progress-wrap {
+    width: 90%;
+    margin: auto;
+}
+
+.progress {
+    background: #f3f3f3;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    height: 22px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+}

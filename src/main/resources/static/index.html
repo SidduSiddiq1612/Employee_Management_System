@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+    <div id="errorBox" class="error-msg">
+        <div class="error-icon">⚠️</div>
+        <div class="error-text-container">
+            <b>Invalid Email address or Password.</b>
+            <span>Error!</span>
+        </div>
+        <div class="close-error" onclick="hideError()">&times;</div>
+    </div>
+
+    <div class="about">
+        <h2>JALA Academy</h2>
+    </div>
+
+    <div class="credentials-hint">
+        Use the below details to login<br>
+        Email : training@jalaacademy.com<br>
+        Password : jobprogram<br>
+        <b><mark>Learn everything on Real-Time Scenarios. FREE for all.</mark></b>
+    </div>
+    
+    <div class="signin">
+        <p>Sign in</p>
+        
+        <form id="loginForm" autocomplete="on">
+            <div class="form-group">
+                <input type="text" id="email" placeholder="Email or Mobile No" autocomplete="username email" autocorrect="off" autocapitalize="off" spellcheck="false">
+            </div>
+
+            <div class="form-group">
+                <input type="password" id="password" placeholder="Password" autocomplete="new-password" autocorrect="off" autocapitalize="off" spellcheck="false">
+            </div>
+
+            <div class="row">
+                <label>
+                    <input type="checkbox"> Remember Me
+                </label>
+                <button type="submit" class="btn-primary">Sign in</button>
+            </div>
+        </form>
+
+        <p class="or-text">- OR -</p>
+        
+        <div class="forgotpassword">
+            <button>
+                <a href="Pages/forgotpassword.html">Forgot Password</a>
+            </button>
+        </div>
+        
+        <div class="adminlink">
+            <a href="Pages/adminlogin.html">Admin Login</a>
+        </div>
+    </div>
+
+    <div class="footertext">
+        JALA Academy offers Job Guaranteed Programs for Freshers to 12 years’ experience on Full Stack Development / Automation Testing / Dev-Ops / QA/ SDET/Cyber Security / RPA / Cloud Technologies. Training would be completely on live Project scenarios Read our website JALA Academy for more details :
+        <a href="https://jalaacademy.com/" target="_blank">https://jalaacademy.com/</a>
+    </div>
+
+    <!-- JS -->
+    <script src="js/login.js"></script>
+</body>
+</html>

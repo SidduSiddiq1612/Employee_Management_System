@@ -1,0 +1,103 @@
+/* ================= WRAPPER ================= */
+.collapse-wrapper {
+    padding: 25px 30px;
+}
+
+/* ================= HEADER ================= */
+.collapse-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.collapse-header h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+/* ================= BREADCRUMB ================= */
+.collapse-breadcrumb {
+    font-size: 14px;
+    color: #666;
+}
+
+.collapse-breadcrumb i {
+    margin-right: 6px;
+}
+
+.home-link {
+    cursor: pointer;
+    color: #2b7dbd;
+}
+
+.home-link:hover {
+    text-decoration: underline;
+}
+
+/* ================= CARD ================= */
+.collapse-card {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.1);
+    overflow: hidden;
+}
+
+/* ================= TABS ================= */
+.collapse-tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+}
+
+.collapse-tab {
+    padding: 12px 22px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #1a73a8;
+    background: #ffffff;
+    border-right: 1px solid #ddd;
+    transition: all 0.2s ease;
+}
+
+.collapse-tab.active {
+    background: #3f8fbe;
+    color: #fff;
+    font-weight: 600;
+}
+
+/* ================= CONTENT ================= */
+.collapse-content {
+    padding: 25px;
+}
+
+/* ================= ACCORDION ================= */
+.accordion-item {
+    margin-bottom: 12px;
+    border: 1px solid #e5e5e5;
+}
+
+.accordion-header {
+    background: #3f8fbe;
+    color: #fff;
+    padding: 18px 20px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.accordion-icon {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.accordion-body {
+    display: none;
+    padding: 20px;
+    background: #fff;
+    line-height: 1.8;
+}
+
+.accordion-item.active .accordion-body {
+    display: block;
+}

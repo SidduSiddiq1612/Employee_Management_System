@@ -1,0 +1,75 @@
+.links-wrapper {
+    width: 100%;
+}
+
+/* Card */
+.links-card {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 0;
+}
+
+/* Tabs */
+.links-tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+}
+
+.links-tab {
+    padding: 12px 25px;
+    border: none;
+    background: #3f8fbd;
+    color: #fff;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.links-tab:not(.active) {
+    background: #f4f6f9;
+    color: #3f8fbd;
+}
+
+.links-tab.active {
+    background: #3f8fbd;
+    color: #fff;
+}
+
+/* Content */
+.links-content {
+    padding: 60px 20px;
+    text-align: center;
+    min-height: 200px;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Text Links */
+.tab-content a {
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 15px;
+}
+
+.red { color: red; }
+.blue { color: blue; }
+.green { color: green; }
+.orange { color: orange; }
+
+/* Image Links */
+.image-links img {
+    width: 120px;
+    margin: 0 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.image-links img:hover {
+    transform: scale(1.1);
+}

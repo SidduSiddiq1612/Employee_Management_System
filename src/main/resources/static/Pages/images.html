@@ -1,0 +1,60 @@
+<div class="images-wrapper">
+    <!-- DELETE SUCCESS MESSAGE -->
+<div id="deleteToast" class="delete-toast">
+    ✔ File deleted successfully.<br>Success!
+</div>
+
+<!-- UPLOAD SUCCESS MESSAGE -->
+<!-- UPLOAD SUCCESS MESSAGE -->
+<div id="uploadToast" class="upload-toast">
+    ✔ File uploaded successfully.<br>Success!
+</div>
+
+
+
+
+
+    <!-- ================= PAGE HEADER ================= -->
+    <div class="page-header">
+        <h1>Uploading / Downloading Image</h1>
+
+        <div class="breadcrumb">
+            <i class="fa-solid fa-house"></i>
+            <span class="home-link" data-page="Pages/home.html">Home</span>
+            <span> > More > Uploading / Downloading Image</span>
+        </div>
+    </div>
+
+    <!-- ================= UPLOAD SECTION ================= -->
+    
+
+    <div class="form-row">
+
+        <!-- FILE INPUT -->
+        <div class="form-group">
+            <label>Select File :</label>
+            <div class="file-box">
+                <label class="choose-btn">
+                    Choose File
+                    <input type="file" id="fileInput" hidden>
+                </label>
+                <span id="fileNameText">No file chosen</span>
+            </div>
+        </div>
+
+        <!-- FILE NAME -->
+        <div class="form-group">
+            <label>File Name :</label>
+            <input type="text" id="fileName" placeholder="File Name">
+        </div>
+
+        <!-- BUTTON -->
+        <button id="uploadBtn">Upload</button>
+    </div>
+
+    <!-- ================= IMAGE LIST ================= -->
+    <div class="images-title">List Of Images :</div>
+
+    <div class="image-grid" id="imageGrid"></div>
+
+</div>

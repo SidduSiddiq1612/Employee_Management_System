@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Create</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../../css/employeecreate.css">
+    
+    <style>
+        /* Ensuring inline error messages are ready */
+        .error-msg {
+            color: #ff0000;
+            font-size: 13px;
+            margin-top: 5px;
+            display: none;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="mainToast" class="toast-container">
+    <div class="toast-content">
+        <i id="toastIcon" class="fa-solid fa-shield-halved toast-icon"></i>
+        <div class="toast-text">
+            <strong id="toastTitle">Please fill all the required fields first</strong>
+            <span id="toastStatus">Notification</span>
+        </div>
+        <i class="fa-solid fa-xmark toast-close" onclick="hideToast()"></i>
+    </div>
+</div>
+
+<div class="emp-create-wrapper">
+    <div class="page-header-container">
+        <div class="page-title">
+            <h1>Employee <small>Create</small></h1>
+        </div>
+        <div class="emp-breadcrumb">
+            <i class="fa-solid fa-house"></i>
+            <span class="home-link" data-page="Pages/home.html">Home</span>
+            &nbsp;>&nbsp; Employee &nbsp;>&nbsp; Create
+        </div>
+    </div>
+
+    <div class="emp-card">
+        <div class="emp-card-header">
+            Employee Details
+        </div>
+
+        <form id="employeeForm" novalidate>
+            <div class="emp-card-body">
+
+                <div class="form-grid-row">
+                    <div class="form-group-3">
+                        <label for="firstName">First Name <span class="text-danger">*</span></label>
+                        <input type="text" id="firstName" name="firstName" class="form-control" placeholder="First Name">
+                        <small class="error-msg" id="err-firstName">Please enter first name.</small>
+                    </div>
+
+                    <div class="form-group-3">
+                        <label for="lastName">Last Name <span class="text-danger">*</span></label>
+                        <input type="text" id="lastName" name="lastName" class="form-control" placeholder="Last Name">
+                        <small class="error-msg" id="err-lastName">Please enter last name.</small>
+                    </div>
+
+                    <div class="form-group-3">
+                        <label for="email">Email ID <span class="text-danger">*</span></label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="Email Id">
+                        <small class="error-msg" id="err-email">Please enter a valid email.</small>
+                    </div>
+                </div>
+
+                <div class="form-grid-row">
+                    <div class="form-group-3">
+                        <label for="mobile">Mobile Number <span class="text-danger">*</span></label>
+                        <input type="tel" id="mobile" name="mobile" class="form-control" maxlength="10" placeholder="Mobile No">
+                        <small class="error-msg" id="err-mobile">Please enter 10-digit mobile number.</small>
+                    </div>
+
+                    <div class="form-group-3">
+                        <label for="dob">Date of Birth <span class="text-danger">*</span></label>
+                        <input type="date" id="dob" name="dob" class="form-control">
+                        <small class="error-msg" id="err-dob">Please select date of birth.</small>
+                    </div>
+
+                    <div class="form-group-3">
+                        <label>Gender :</label>
+                        <div class="gender-inline-wrap">
+                            <label><input type="radio" name="gender" value="Male" checked> Male</label>
+                            <label><input type="radio" name="gender" value="Female"> Female</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-grid-row">
+                    <div class="form-group-12">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" class="form-control" placeholder="Address" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <div class="location-fixed-row">
+                    <div class="loc-small-item">
+                        <label for="country">Country <span class="text-danger">*</span></label>
+                        <select id="country" name="country" class="form-control">
+                            <option value="">--Select Country--</option>
+                            <option value="India">India</option>
+                            <option value="USA">USA</option>
+                            <option value="Bangladesh">Bangladesh</option>
+                            <option value="Canada">Canada</option>
+                            <option value="China">China</option>
+                            <option value="France">France</option>
+                            <option value="Japan">Japan</option>
+                            <option value="Nepal">Nepal</option>
+                            <option value="Srilanka">Srilanka</option>
+                            <option value="UK">UK</option>
+                        </select>
+                        <small class="error-msg" id="err-country">Please select country.</small>
+                    </div>
+
+                    <div class="loc-small-item">
+                        <label for="city">City <span class="text-danger">*</span></label>
+                        <select id="city" name="city" class="form-control">
+                            <option value="">--Select City--</option>
+                        </select>
+                        <small class="error-msg" id="err-city">Please select city.</small>
+                    </div>
+
+                    <div class="loc-checkbox-item">
+                        <label class="check-label">
+                            <input type="checkbox" id="otherCityCheck" name="isOtherCity">
+                            Other City
+                        </label>
+                    </div>
+
+                    <div class="loc-small-item" id="otherCityWrapper" style="display: none;">
+                        <label for="otherCityName">Other City Name <span class="text-danger">*</span></label>
+                        <input type="text" id="otherCityName" name="otherCityName" class="form-control" placeholder="Enter City">
+                        <small class="error-msg" id="err-otherCityName">Please enter city name.</small>
+                    </div>
+                </div>
+
+                <h3 class="section-title">Skills</h3>
+                <div class="skills-grid">
+                    <label><input type="checkbox" name="skills" value="AWS"> AWS</label>
+                    <label><input type="checkbox" name="skills" value="DevOps"> DevOps</label>
+                    <label><input type="checkbox" name="skills" value="FullStack"> Full Stack Developer</label>
+                    <label><input type="checkbox" name="skills" value="Middleware"> Middleware</label>
+                    <label><input type="checkbox" name="skills" value="QA"> QA-Automation</label>
+                    <label><input type="checkbox" name="skills" value="WebServices"> WebServices</label>
+                </div>
+
+            </div>
+
+            <div class="emp-card-footer">
+                <button type="submit" class="btn btn-save">
+                    <i class="fa-solid fa-floppy-disk"></i> Save
+                </button>
+                <button type="button" class="btn btn-cancel" onclick="window.location.reload()">
+                    <i class="fa-solid fa-xmark"></i> Cancel
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="../../js/employeecreate.js"></script>
+
+</body>
+</html>

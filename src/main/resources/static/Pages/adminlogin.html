@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<!-- Toast Message -->
+<div id="toast" class="toast">
+    <span id="toastMessage">⚠️ Please fill all the required field</span>
+    <b onclick="hideToast()">×</b>
+</div>
+
+<div class="heading">
+    <h2>Magnus</h2>
+</div>
+
+<div class="admin-box">
+    <h3>Admin - Sign in</h3>
+
+    <form id="adminForm">
+
+        <!-- Inside Error Box -->
+        <div id="errorBox" class="error-box">
+            <span id="errorMessage">Invalid Email and Password.</span>
+            <b onclick="hideError()">×</b>
+        </div>
+
+        <div class="field">
+            <input type="text" id="email" placeholder="Email or Mobile No">
+            <small id="emailError">Please enter email or mobile no.</small>
+        </div>
+
+        <div class="field">
+            <input type="password" id="password" placeholder="Password">
+            <small id="passwordError">Please enter password.</small>
+        </div>
+
+        <div class="row">
+            <a href="../index.html">Back</a>
+            <button type="submit">Sign In</button>
+        </div>
+
+    </form>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    JALA Technologies offers Job Guaranteed Programs for Freshers to 10 years’ experience on JAVA/.Net / Automation Testing / Dev-Ops / Middleware Technologies / WebLogic / JBoss / Tomcat / Python/AI/DataScience and for those who want to be a software engineer in 90 Days.
+    <a href="http://jalatechnologies.com/contact-us.html" target="_blank">http://jalatechnologies.com/contact-us.html</a>
+</div>
+
+
+<script src="../js/admin.js"></script>
+</body>
+</html>

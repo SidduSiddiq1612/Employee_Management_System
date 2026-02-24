@@ -1,0 +1,97 @@
+/* ================= WRAPPER ================= */
+.autocomplete-wrapper {
+    padding: 25px 30px;
+}
+
+/* ================= HEADER ================= */
+.autocomplete-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.autocomplete-header h1 {
+    font-size: 28px;
+    color: #2c2c2c;
+    margin: 0;
+}
+
+/* ================= BREADCRUMB ================= */
+.autocomplete-breadcrumb {
+    font-size: 14px;
+    color: #666;
+}
+
+.autocomplete-breadcrumb i {
+    margin-right: 6px;
+}
+
+.home-link {
+    cursor: pointer;
+    color: #303437;
+}
+
+.home-link:hover {
+    text-decoration: none;
+}
+
+/* ================= CARD ================= */
+.autocomplete-card {
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.1);
+    overflow: hidden;
+    height: 250px;
+}
+
+/* ================= TABS ================= */
+.autocomplete-tabs {
+    display: flex;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.autocomplete-tab {
+    padding: 12px 22px;
+    cursor: pointer;
+    font-size: 15px;
+    background: #ffffff;
+    color: #1a73a8;
+    border-right: 1px solid #dcdcdc;
+    transition: all 0.2s ease;
+}
+
+.autocomplete-tab.active {
+    background: #4b93c4;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* ================= CONTENT ================= */
+.autocomplete-content {
+    padding: 25px;
+}
+
+.autocomplete-form-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.autocomplete-form-row label {
+    min-width: 50px;
+    font-size: 14px;
+}
+
+.autocomplete-form-row input {
+    width: 420px;
+    height: 32px;
+    padding: 4px 8px;
+    border: 1px solid #c7cdd3;
+    font-size: 14px;
+    outline: none;
+}
+
+.autocomplete-form-row input:focus {
+    border-color: #4b93c4;
+}

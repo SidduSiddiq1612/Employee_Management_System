@@ -1,0 +1,65 @@
+/* ================= WRAPPER ================= */
+.slider-wrapper {
+    padding: 25px 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ================= HEADER ================= */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    color: #2c2c2c;
+}
+
+.breadcrumb {
+    font-size: 14px;
+    color: #666;
+}
+
+.home-link {
+    cursor: pointer;
+    color: #2c2c2c;
+}
+
+/* ================= CARD ================= */
+.slider-card {
+    background: #f5f5f5e1;
+    border-radius: 6px;
+    padding: 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* TAB HEADER */
+.slider-tab {
+    background: #e6e6e6;
+    padding: 12px 20px;
+    font-weight: 600;
+    border-bottom: 1px solid #5e90c6;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    color: #537ba5;
+}
+
+/* CONTENT AREA */
+.slider-content {
+    padding: 40px 30px;
+}
+
+/* RANGE INPUT */
+#sliderRange {
+    width: 100%;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+/* VALUE TEXT */
+.slider-value {
+    font-size: 16px;
+}

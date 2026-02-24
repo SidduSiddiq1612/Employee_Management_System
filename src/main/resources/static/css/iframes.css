@@ -1,0 +1,59 @@
+/* ================= WRAPPER ================= */
+.iframe-wrapper {
+    width: 100%;
+}
+
+/* ================= CARD ================= */
+.iframe-card {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* ================= TAB ================= */
+.iframe-tab {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 20px;
+}
+
+.iframe-tab span {
+    font-size: 16px;
+    color: #2f80c1;
+    border-top: 4px solid #2f80c1;
+    padding-top: 6px;
+}
+
+/* ================= CONTENT ================= */
+.iframe-content {
+    padding: 60px 30px 80px 30px;  /* more breathing space */
+    text-align: center;
+}
+
+/* ================= FRAME TITLES ================= */
+.frame-title {
+    font-size: 32px;
+    font-weight: 500;
+    margin: 220px 0;   /* 🔥 THIS FIXES THE GAP */
+}
+
+/* First heading slightly less top margin */
+.frame-title:first-of-type {
+    margin-top: 10px;
+}
+
+/* ================= IFRAME CONTAINER ================= */
+.iframe-container {
+    width: 70%;
+    margin: 40px auto 80px auto;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+}
+
+/* ================= SCROLLABLE IFRAME ================= */
+.scroll-iframe {
+    width: 100%;
+    height: 420px;   /* adjust height here */
+    border: none;
+}

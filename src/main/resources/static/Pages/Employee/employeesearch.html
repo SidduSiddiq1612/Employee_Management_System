@@ -1,0 +1,93 @@
+<div class="employee-wrapper">
+
+    <div id="deleteToast" class="delete-toast">
+        <i class="fa-solid fa-check toast-check"></i>
+        <div class="toast-text">
+            <strong>Record deleted successfully</strong>
+            <div>Success!</div>
+        </div>
+        <button type="button" class="toast-close-btn" onclick="hideDeleteToast()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <div class="page-header">
+        <div class="page-title">
+            <h1>Employee <span>Search</span></h1>
+        </div>
+        <div class="emp-breadcrumb">
+            <i class="fa-solid fa-house"></i>
+            <span class="home-link" data-page="Pages/home.html" onclick="handleNavigation(this)">Home</span>
+            &nbsp;>&nbsp; Employee &nbsp;>&nbsp; Search
+        </div>
+    </div>
+
+    <div class="search-card">
+        
+        <div class="search-card-header">
+            <h2>Search Employee</h2>
+            <button class="add-btn" 
+                    data-page="Pages/Employee/employeecreate.html" 
+                    onclick="handleNavigation(this)">
+                Add Employee
+            </button>
+        </div>
+
+        <div class="search-row">
+            <div class="search-group">
+                <label for="searchName">Name</label>
+                <input type="text" id="searchName" placeholder="Employee Name">
+            </div>
+
+            <div class="search-group">
+                <label for="searchMobile">Mobile No</label>
+                <input type="text" id="searchMobile" placeholder="Mobile No">
+            </div>
+
+            <div class="search-buttons">
+                <button id="searchBtn" class="btn-search" onclick="applyFilters()">
+                    Search
+                </button>
+                <button id="clearBtn" class="btn-clear" onclick="clearFilters()">
+                    Clear
+                </button>
+            </div>
+        </div>
+
+        <div class="table-wrapper">
+            <table class="employee-table">
+                <thead>
+                    <tr>
+                        <th>First Name <i class="fa-solid fa-sort"></i></th>
+                        <th>Last Name <i class="fa-solid fa-sort"></i></th>
+                        <th>Mobile No <i class="fa-solid fa-sort"></i></th>
+                        <th>Email Id <i class="fa-solid fa-sort"></i></th>
+                        <th>Gender</th>
+                        <th>Birth Date <i class="fa-solid fa-sort"></i></th>
+                        <th>Country <i class="fa-solid fa-sort"></i></th>
+                        <th>City <i class="fa-solid fa-sort"></i></th>
+                        <th class="action-column">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="employeeTableBody">
+                    </tbody>
+            </table>
+        </div>
+
+        <div id="pagination" class="pagination"></div>
+    </div>
+
+    <div id="deleteModal" class="delete-modal">
+        <div class="delete-box">
+            <span class="delete-close" onclick="closeDeleteModal()">&times;</span>
+            <div class="delete-icon">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <h2>Are you sure you want to delete?</h2>
+            <div class="delete-actions">
+                <button id="confirmDelete" class="btn-yes">Yes</button>
+                <button class="btn-no" onclick="closeDeleteModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+</div>

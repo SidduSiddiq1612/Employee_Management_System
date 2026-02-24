@@ -1,0 +1,162 @@
+*{
+            box-sizing: border-box;
+        }
+        body{
+             background: #dcdfe3;
+            height: 125vh;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        .about{
+            color: rgb(62, 62, 62);
+            font-size: 24px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .credentials-hint{
+            text-align: center;
+            line-height: 25px;
+            margin-bottom: 25px;
+            color: #3d3c3c;
+            font-size: 16px;
+        }
+
+        .signin{
+            width: 350px;
+            background: #fff;
+            padding: 20px;
+            font-size: 18px;
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: 0 1px 8px rgba(19, 18, 18, 0.1);
+            text-align: center;
+            color: #5d5757;
+            margin-bottom: 25px;
+        }
+
+        /* --- UPDATED ERROR NOTIFICATION STYLE --- */
+        .error-msg {
+            display: none; /* Hidden by default */
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #d9534f; /* Red background from image */
+            color: white;
+            padding: 15px;
+            border-radius: 4px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+            width: 300px;
+            text-align: left;
+            align-items: flex-start;
+            cursor: pointer;
+            opacity: 0.8;
+        }
+        .error-msg:hover{
+            background-color: #bd362f;
+            box-shadow: 0px 1px 10px  black;
+            opacity: 1;
+        }
+
+        .error-icon {
+            font-size: 24px;
+            margin-right: 12px;
+        }
+
+        .error-text-container {
+            flex-grow: 1;
+        }
+
+        .error-text-container b {
+            display: block;
+            font-size: 14px;
+        }
+
+        .error-text-container span {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+        
+
+        .close-error {
+            cursor: pointer;
+            font-size: 18px;
+            margin-left: 10px;
+            line-height: 1;
+        }
+        /* ---------------------------------------- */
+
+        .form-group {
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        .form-group input{
+            width: 100%;
+            height: 35px;
+            padding: 2px 2px 2px 8px;
+            margin-top: 10px;
+            border:1px solid rgb(202, 201, 201);
+        }
+
+        .row{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 15px;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .btn-primary{
+            padding: 8px 15px;
+            background-color: rgb(88, 144, 229);
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover{
+            background-color:rgb(50, 86, 141);
+        }
+
+        .forgotpassword button{
+            width: 100%;
+            padding: 8px;
+            background-color:rgb(70, 107, 176);
+            border: none;
+            cursor: pointer;
+            margin-bottom: 5px;
+        }
+
+        .forgotpassword button a{
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+        }
+
+        .adminlink a{
+            text-decoration: none;
+            font-size: 16px;
+            color: rgb(65, 110, 126);
+        }
+
+        .footertext{
+            width: 90%;
+            
+            background-color: rgb(12, 134, 182);
+            padding: 20px;
+            color: white;
+            margin: 20px auto;
+            font-size: 14px;
+            border-radius: 3px;
+            line-height: 1.5;
+        }
+
+        .footertext a{
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
